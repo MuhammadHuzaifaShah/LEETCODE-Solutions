@@ -13,4 +13,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0560-subarray-sum-equals-k) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0070-climbing-stairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
