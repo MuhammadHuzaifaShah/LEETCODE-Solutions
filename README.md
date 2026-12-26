@@ -5,10 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [3842-toggle-light-bulbs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [3842-toggle-light-bulbs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -25,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0070-climbing-stairs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
