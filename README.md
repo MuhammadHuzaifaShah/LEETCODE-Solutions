@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0070-climbing-stairs) |
+| [3894-traffic-signal-color](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -35,4 +36,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3894-traffic-signal-color) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
