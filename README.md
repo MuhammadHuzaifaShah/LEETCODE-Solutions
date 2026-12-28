@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [3842-toggle-light-bulbs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
