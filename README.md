@@ -42,5 +42,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3894-traffic-signal-color) |
+## Two Pointers
+|  |
+| ------- |
+| [0151-reverse-words-in-a-string](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0151-reverse-words-in-a-string) |
 <!---LeetCode Topics End-->
