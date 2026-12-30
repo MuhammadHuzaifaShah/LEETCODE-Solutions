@@ -5,12 +5,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -43,9 +45,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0151-reverse-words-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/0151-reverse-words-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MuhammadHuzaifaShah/LEETCODE-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
